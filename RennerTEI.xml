@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model
+href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng"
+type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI version="3.3.0" xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>The shortest TEI Document Imaginable</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>
+          First published as part of TEI P2, this is the P5 version using a
+          namespace.
+        </p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>No source: this is an original work.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <pb />
+      <div>
+        <head>Entwurf einer provisorischen Verfassung:</head>
+        <p>
+          Wir freigewählte Abgeordnete, Kraft des allgemeinen und gleichen Stimmrechts zur Zeit
+          <lb n="2"/>allein befugten<add>und gesetzlichen</add> Vertreter des deutschen Volkes
+          <lb n="3"/>der bisherigen im Reichsrat vertretenen<lb n="4"/>Königreiche und Länder der Öster-<lb n="5"/>reichisch - Ungarischen Monarchie
+        </p>
+<br>
+
+   <p> haben uns infolge der allgemeinen Auflösung des Staates und der völligen Unhaltbarkeit
+<lb n="6"/>seiner Verfassung<subst><del>und</del><add>,</add></subst> nachdem sich alle übrigen<lb n="7"/>Nationen der Monarchie von dem bisherigen, auf<lb n="8"/>der akjsnfakck Saktion ruhenden Länder<lb n="9"/>verbände losgesagt haben, und da da[x] unser<lb n="10"/>Volk auf sich selbst und allein angewiesen<lb n="11"/>ist, in der Not des K   rieges zu einer provi-<lb n="12"/>sorischen Nationalversammlung zusam<lb n="13"/>enge<subst><del>schlossen</del><add>tan</add></subst>und für unser Volk<lb n="14"/>und Land die nachstehende provisorische<lb n="15"/>Verfassung beschlossen:</p>
+
+<p>
+<head type="sub">Erster Titel: </head>
+</p>
+<p>
+<lb n="17"/>Vom Namen, Wesen und <subst><del>Wappen</del><add>Zeichen</add></subst> <lb n="18"/>des Staates 
+</p>
+<p>
+<lb n="19"/>§ I:
+</p>
+<p>
+<lb n="20"/>Die <del><unclear reason="illegible"></unclear></del>Angehörigen des deutschen Volkes,<lb n="21"/>welche in <add>einem Teile</add> der Oesterreich<add>isch</add>- Ungararischen Monarchie
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>
