@@ -6,16 +6,15 @@ type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>The shortest TEI Document Imaginable</title>
+        <title>Entwurf einer provisorischen Verfassung - TEI Transkription</title>
       </titleStmt>
       <publicationStmt>
         <p>
-          First published as part of TEI P2, this is the P5 version using a
-          namespace.
+          
         </p>
       </publicationStmt>
       <sourceDesc>
-        <p>No source: this is an original work.</p>
+        <p></p>
       </sourceDesc>
     </fileDesc>
   </teiHeader>
